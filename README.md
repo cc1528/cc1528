@@ -10,7 +10,7 @@ My interests lie at the intersection of **machine learning, computer vision, inf
 
 - **[Medical Image Segmentation Thesis](https://github.com/cc1528/MedSAM_Universeg_2024)**: Compared **MedSAM** and **UniverSeg** for ultrasound image segmentation, exploring feature representations and support set selection.
 
-- **[Information Retrieval Research. ThinkQE](https://github.com/damidirad/Think_QE_IR2)**: Currently working on critical analysis and experimental evaluation of reasoning-based query expansion, focusing on query-level retrieval performance and effectiveness.
+- **[Information Retrieval Research. ThinkQE](https://github.com/damidirad/Think_QE_IR2)**: Reproducibility and extension of reasoning-based query expansion, focusing on retrieval dynamics, query difficulty, expansion accumulation and adaptive stopping across TREC DL19, DL20 and BRIGHT. Conducted statistical analyses and investigated effectiveness–efficiency trade-offs in iterative retrieval.
 
 - **[LLaMA 2 7B Fine-tuning Study](https://github.com/khna89/nlp2_project)**: Compared **In-Context Learning (ICL)**, **QLoRA**, and **Direct Preference Optimization (DPO)** for language model adaptation and preference alignment.
 ---
