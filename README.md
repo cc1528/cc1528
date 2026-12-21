@@ -10,12 +10,9 @@ My interests lie at the intersection of **machine learning, computer vision, inf
 
 - **[Medical Image Segmentation Thesis](https://github.com/cc1528/MedSAM_Universeg_2024)**: Compared **MedSAM** and **UniverSeg** for ultrasound image segmentation, exploring feature representations and support set selection.
 
-- **[LLaMA 2 7B Fine-tuning Study](https://github.com/khna89/nlp2_project)**: Compared **In-Context Learning (ICL)**, **QLoRA**, and **Direct Preference Optimization (DPO)** for language model adaptation and preference alignment.
-
 - **[Information Retrieval Research. ThinkQE](https://github.com/damidirad/Think_QE_IR2)**: Currently working on critical analysis and experimental evaluation of reasoning-based query expansion, focusing on query-level retrieval performance and effectiveness.
 
-- **[Plant Health AI](https://github.com/cc1528/plant-health-ai)**: Developed a deep learning approach for detecting plant diseases from leaf images using computer vision and transfer learning.
-
+- **[LLaMA 2 7B Fine-tuning Study](https://github.com/khna89/nlp2_project)**: Compared **In-Context Learning (ICL)**, **QLoRA**, and **Direct Preference Optimization (DPO)** for language model adaptation and preference alignment.
 ---
 
 ###  Currently Learning & Exploring
